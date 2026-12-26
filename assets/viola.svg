@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 60" width="360" height="60">
+<title>Violet growth study</title>
+<defs>
+<g id="leaf"><path fill="#95b8a0" d="M0 0Q-22 1-19-14Q-4-16 0 0"/><path stroke="#628673" d="M0 0L-15-11"/></g>
+<g id="bud"><path fill="none" stroke="#759785" stroke-width="2" d="M0 0Q-5-14 0-25"/><use href="#leaf" y="-7"/><use href="#leaf" transform="translate(-2 -13) scale(-.75 .75)"/></g>
+<g id="flower"><path fill="#bb9ada" d="M0 0C-26-12-3-23 0-6C5-24 24-10 0 0"/><path fill="#d2b3e4" d="M0 0C-18-12-22 8-5 4C-12 19 13 19 5 4C23 9 15-12 0 0"/><path stroke="#9667b1" fill="none" d="M-6-2L0 1L6-2M-3 6L0 1L3 6"/><circle r="2.6" cy="1" fill="#ffda87"/></g>
+<circle id="dot" r="2.2" fill="#dba9c0"/></defs>
+<path stroke="#c2aec9" stroke-linecap="round" stroke-dasharray="1 6" d="M8 49H352"/>
+<ellipse fill="#c99f91" cx="40" cy="43" rx="6" ry="3.6" transform="rotate(-26 40 43)"/>
+<g transform="translate(109 48) scale(.65)"><use href="#bud"/></g>
+<g transform="translate(179 48)"><use href="#bud"/><ellipse cy="-27" rx="4" ry="6" fill="#e7aac6"/></g>
+<g transform="translate(248 48)"><use href="#bud"/><use href="#flower" y="-29"/></g>
+<g transform="translate(320 48)"><use href="#bud"/><use href="#flower" y="-32"/><use href="#leaf" transform="scale(-1 1)"/><use href="#flower" transform="translate(14 -19) scale(.62)"/></g>
+<use href="#dot" x="74" y="32"/><use href="#dot" x="144" y="32"/><use href="#dot" x="214" y="32"/><use href="#dot" x="284" y="32"/>
+</svg>
